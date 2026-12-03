@@ -12,14 +12,12 @@ import lombok.Setter;
 @AllArgsConstructor
 public class UserDTO {
 
-    private String name;
+    private String userName;
     private String email;
+    private Integer id;
 
     /*METHODS */
 
-    //replaced by Lombok @AllArgsConstructor
-//    public UserDTO(String name, String email) {
-//        this.name = name;
-//        this.email = email;
-//    }
+    //constructor replaced by Lombok @AllArgsConstructor
+
 }
