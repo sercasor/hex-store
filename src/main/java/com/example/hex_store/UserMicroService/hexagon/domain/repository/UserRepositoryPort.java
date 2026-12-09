@@ -4,5 +4,5 @@ import com.example.hex_store.UserMicroService.hexagon.domain.model.User;
 
 public interface UserRepositoryPort {
 
-    public User findUserbyID();
+    public User findUserByID(Integer id);
 }

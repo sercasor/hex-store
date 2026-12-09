@@ -1,7 +1,9 @@
 package com.example.hex_store.UserMicroService.hexagon.domain.model;
 
 import jakarta.validation.constraints.*;
+import lombok.AllArgsConstructor;
 
+@AllArgsConstructor
 public class User {
     private Integer id;
     @NotEmpty //includes NotNull
