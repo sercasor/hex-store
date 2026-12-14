@@ -13,7 +13,6 @@ import java.util.NoSuchElementException;
 // or this Lombok annotation is added
 public class UserRepositoryAdapter implements UserRepositoryPort {
     private final UserJpaRepository userJpaRepository;
-    //TODO: FINISH METHOD USING THE MAPPER
     @Override
     public User findUserByID(Integer id) {
         return this.userJpaRepository.findByProductId(id)
