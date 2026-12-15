@@ -11,7 +11,6 @@ public class UserInteractorImpl implements IUserInteractor{
 
     private final UserRepositoryPort userRepository;
 
-    //TODO: FINISH WITH THE LOGIC
     @Override
     public User findProductById(Integer productId) {
         return this.userRepository.findUserByID(productId);

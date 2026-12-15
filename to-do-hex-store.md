@@ -1,5 +1,2 @@
-UserRestController
-UserDtoMapper
-IUserInteractor
-UserInteractorImpl
-UserInteractorImpl
+application.properties
+db config
