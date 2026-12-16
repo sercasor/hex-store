@@ -8,6 +8,6 @@ import java.util.Optional;
 
 @Repository
 public interface UserJpaRepository extends JpaRepository<UserHexaEntity, Long> {
-    Optional<UserHexaEntity> findByProductId(Integer productId);
+    Optional<UserHexaEntity> findByUserId(Integer userId);
 
 }

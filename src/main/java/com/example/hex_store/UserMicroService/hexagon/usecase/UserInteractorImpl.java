@@ -12,7 +12,7 @@ public class UserInteractorImpl implements IUserInteractor{
     private final UserRepositoryPort userRepository;
 
     @Override
-    public User findProductById(Integer productId) {
-        return this.userRepository.findUserByID(productId);
+    public User findUserById(Integer userId) {
+        return this.userRepository.findUserByID(userId);
     }
 }

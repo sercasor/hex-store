@@ -20,7 +20,7 @@ public class UserRestController {
     public UserDTO findUserByUserId(
         @PathVariable Integer userId
     ){
-        return UserDtoMapper.fromUserToDTO(this.userInteractor.findProductById(userId));
+        return UserDtoMapper.fromUserToDTO(this.userInteractor.findUserById(userId));
 
     }
 }

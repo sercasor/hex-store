@@ -1,0 +1,12 @@
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/HexStoreApplication.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/common/UserDTO.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/hexagon/domain/model/User.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/hexagon/domain/repository/UserRepositoryPort.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/hexagon/infrastructure/database.mysql/adapter/UserRepositoryAdapter.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/hexagon/infrastructure/database.mysql/entity/UserHexaEntity.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/hexagon/infrastructure/database.mysql/mapper/UserEntityMapper.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/hexagon/infrastructure/database.mysql/repository/UserJpaRepository.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/hexagon/infrastructure/rest/controller/UserRestController.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/hexagon/infrastructure/rest/mapper/UserDtoMapper.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/hexagon/usecase/IUserInteractor.java
+/home/sergio/Documents/hex-store/src/main/java/com/example/hex_store/UserMicroService/hexagon/usecase/UserInteractorImpl.java
